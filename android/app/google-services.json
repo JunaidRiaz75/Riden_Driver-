@@ -1,0 +1,122 @@
+{
+  "project_info": {
+    "project_number": "900179683499",
+    "project_id": "ridencanada-5dcfa",
+    "storage_bucket": "ridencanada-5dcfa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:900179683499:android:517fa8353e4e381d686fee",
+        "android_client_info": {
+          "package_name": "com.riden.driver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "900179683499-8o9n2jph5ljj27vvagjlao9aco69filh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.riden.driver",
+            "certificate_hash": "b4cc823fcf6bbf768bd9f9f1e9a24c4e6e4a44ad"
+          }
+        },
+        {
+          "client_id": "900179683499-tp9206hhsk6o0dnt4cq9l4qlef54a5nb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.riden.driver",
+            "certificate_hash": "1284febe1cab0e79b433204f700a95d409363fd3"
+          }
+        },
+        {
+          "client_id": "900179683499-1gae0d7su3t8inr0pcgkvh4uu6uubgeb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAURhq1QxBUAJNuHi5D2b_Dt9gyJgY_ftU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "900179683499-1gae0d7su3t8inr0pcgkvh4uu6uubgeb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "900179683499-2f4vhrapl3ctbukeqk0tmqv5e1t7hq7e.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.riden.passenger"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:900179683499:android:13fc46f51e5b013b686fee",
+        "android_client_info": {
+          "package_name": "com.riden.passenger"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "900179683499-0fqltmdqqbb0ku24ptrf17lv0q98ntba.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.riden.passenger",
+            "certificate_hash": "f03e5d86ba2cbac9e81738e622bf8d974a9036ab"
+          }
+        },
+        {
+          "client_id": "900179683499-4dm0bshb12t7rrvhjl33vtsmufbrg7i8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.riden.passenger",
+            "certificate_hash": "1284febe1cab0e79b433204f700a95d409363fd3"
+          }
+        },
+        {
+          "client_id": "900179683499-pcqqjhahi58epufpvg6t57nbll93eknu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.riden.passenger",
+            "certificate_hash": "b85f0290bf5ae4377fc9a39ed943d1ffe5174b15"
+          }
+        },
+        {
+          "client_id": "900179683499-1gae0d7su3t8inr0pcgkvh4uu6uubgeb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAURhq1QxBUAJNuHi5D2b_Dt9gyJgY_ftU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "900179683499-1gae0d7su3t8inr0pcgkvh4uu6uubgeb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "900179683499-2f4vhrapl3ctbukeqk0tmqv5e1t7hq7e.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.riden.passenger"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

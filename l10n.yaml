@@ -1,0 +1,7 @@
+# Standard Flutter gen-l10n setup. The ARSB UI layer's strings live in
+# lib/l10n/app_en.arb; existing screens keep their hard-coded strings.
+arb-dir: lib/l10n
+template-arb-file: app_en.arb
+output-localization-file: app_localizations.dart
+output-class: AppLocalizations
+nullable-getter: false

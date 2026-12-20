@@ -1,0 +1,274 @@
+{
+  "@@locale": "en",
+  "arsbSheetHandleLabel": "Drag handle",
+  "@arsbSheetHandleLabel": {
+    "description": "Screen-reader label of the grab bar at the top of a bottom sheet."
+  },
+  "arsbCountdownSemantics": "{seconds, plural, =1{1 second remaining} other{{seconds} seconds remaining}}",
+  "@arsbCountdownSemantics": {
+    "description": "Screen-reader label of a countdown ring.",
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "arsbLoadingSemantics": "Loading",
+  "@arsbLoadingSemantics": {
+    "description": "Screen-reader label of a loading skeleton."
+  },
+  "aiPillActive": "AI Active",
+  "@aiPillActive": {
+    "description": "Header pill: AI safety supervision is on."
+  },
+  "aiPillManual": "Manual Mode",
+  "@aiPillManual": {
+    "description": "Header pill: AI supervision is paused."
+  },
+  "aiPillActiveSemantics": "AI supervision is active. Tap for details.",
+  "@aiPillActiveSemantics": {
+    "description": "Screen-reader label of the AI Active pill."
+  },
+  "aiPillManualSemantics": "AI supervision is paused: manual mode. Tap for details.",
+  "@aiPillManualSemantics": {
+    "description": "Screen-reader label of the Manual Mode pill."
+  },
+  "aiSheetActiveBody": "Your ride sessions are being monitored by Riden's AI safety system. No action needed.",
+  "@aiSheetActiveBody": {
+    "description": "Body of the AI Active sheet."
+  },
+  "aiSheetManualBody": "AI monitoring is temporarily paused. Standard safety protocols are still in effect.",
+  "@aiSheetManualBody": {
+    "description": "Body of the Manual Mode sheet."
+  },
+  "commonGotIt": "Got it",
+  "@commonGotIt": {
+    "description": "A button that closes an informational sheet."
+  },
+  "commonContinue": "Continue",
+  "@commonContinue": {
+    "description": "A button that moves on."
+  },
+  "livenessVerified": "Voice verified",
+  "@livenessVerified": {
+    "description": "Shown with a tick after a voice check-in passes."
+  },
+  "livenessRetryTitle": "Let's try that again",
+  "@livenessRetryTitle": {
+    "description": "Title of the voice check-in retry sheet."
+  },
+  "livenessRetryFallbackReason": "We couldn't verify that recording. Please try once more.",
+  "@livenessRetryFallbackReason": {
+    "description": "Retry sheet body when the server gave no reason."
+  },
+  "livenessAttempt": "Attempt {current} of {total}",
+  "@livenessAttempt": {
+    "description": "Attempt counter on the retry sheet.",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "livenessTryAgain": "Try Again",
+  "@livenessTryAgain": {
+    "description": "Retry sheet button: record again."
+  },
+  "livenessFailTitle": "Unable to verify voice",
+  "@livenessFailTitle": {
+    "description": "Title of the voice check-in escalation sheet."
+  },
+  "livenessFailBody": "Your check-in has been escalated to dispatch.",
+  "@livenessFailBody": {
+    "description": "Body of the voice check-in escalation sheet."
+  },
+  "docBannerExpiresIn": "{docType} expires in {days, plural, =1{1 day} other{{days} days}} - tap to update",
+  "@docBannerExpiresIn": {
+    "description": "Expiring-document banner.",
+    "placeholders": {
+      "docType": {
+        "type": "String"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "docBannerExpiresToday": "{docType} expires today - tap to update",
+  "@docBannerExpiresToday": {
+    "description": "Expiring-document banner on the last valid day.",
+    "placeholders": {
+      "docType": {
+        "type": "String"
+      }
+    }
+  },
+  "docBannerExpired": "{docType} has expired - tap to update",
+  "@docBannerExpired": {
+    "description": "Expired-document banner.",
+    "placeholders": {
+      "docType": {
+        "type": "String"
+      }
+    }
+  },
+  "docBannerUrgentSemantics": "Urgent: {message}",
+  "@docBannerUrgentSemantics": {
+    "description": "Screen-reader prefix for the red document banner.",
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "docBannerDismiss": "Dismiss reminder",
+  "@docBannerDismiss": {
+    "description": "Tooltip / label of the amber banner close button."
+  },
+  "riskTitle": "Booking Verification",
+  "@riskTitle": {
+    "description": "Title of the booking-offer verification screen."
+  },
+  "riskFallbackReason": "Please verify this booking before accepting.",
+  "@riskFallbackReason": {
+    "description": "Subtitle when the server gave no reason for the challenge."
+  },
+  "riskCodeSemantics": "Verification code, {length} digits",
+  "@riskCodeSemantics": {
+    "description": "Screen-reader label of the code boxes.",
+    "placeholders": {
+      "length": {
+        "type": "int"
+      }
+    }
+  },
+  "riskDigitsEntered": "{count} of {length} digits entered",
+  "@riskDigitsEntered": {
+    "description": "Screen-reader value of the code boxes.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "length": {
+        "type": "int"
+      }
+    }
+  },
+  "riskVerify": "Verify",
+  "@riskVerify": {
+    "description": "Button that submits the verification code."
+  },
+  "riskIncorrect": "Incorrect code",
+  "@riskIncorrect": {
+    "description": "Shown under the code boxes after a wrong code."
+  },
+  "riskAttempt": "Attempt {current} of {total}",
+  "@riskAttempt": {
+    "description": "Attempt counter on the verification screen.",
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "riskTimesUp": "Time's up",
+  "@riskTimesUp": {
+    "description": "Shown when the verification countdown reaches zero."
+  },
+  "riskTooManyAttempts": "Too many incorrect attempts",
+  "@riskTooManyAttempts": {
+    "description": "Shown after the last wrong code."
+  },
+  "riskUnavailable": "Couldn't verify right now. Please try again.",
+  "@riskUnavailable": {
+    "description": "Shown when the verification request failed."
+  },
+  "riskFlagTooltip": "Flagged for review",
+  "@riskFlagTooltip": {
+    "description": "Tooltip of the amber dot on a flagged booking offer."
+  },
+  "forecastRowLabel": "Forecast this week",
+  "@forecastRowLabel": {
+    "description": "Label of the weekly earnings forecast row."
+  },
+  "forecastRowSemantics": "Forecast this week: {range}",
+  "@forecastRowSemantics": {
+    "description": "Screen-reader label of the forecast row.",
+    "placeholders": {
+      "range": {
+        "type": "String"
+      }
+    }
+  },
+  "forecastRowHiddenSemantics": "Forecast this week: amount hidden",
+  "@forecastRowHiddenSemantics": {
+    "description": "Screen-reader label of the forecast row while amounts are hidden."
+  },
+  "forecastInfoTooltip": "About this forecast",
+  "@forecastInfoTooltip": {
+    "description": "Tooltip / label of the forecast info button."
+  },
+  "forecastInfoBody": "Based on your recent activity and local demand",
+  "@forecastInfoBody": {
+    "description": "Body of the forecast info sheet."
+  },
+  "matchingHintDismiss": "Dismiss hint",
+  "@matchingHintDismiss": {
+    "description": "Tooltip / label of a matching hint card close button."
+  },
+  "matchingHintSemantics": "{severity, select, warning{Warning} other{Tip}}: {message}{zone, select, none{} other{. {zone}}}",
+  "@matchingHintSemantics": {
+    "description": "Screen-reader label of a matching hint card.",
+    "placeholders": {
+      "severity": {
+        "type": "String"
+      },
+      "message": {
+        "type": "String"
+      },
+      "zone": {
+        "type": "String"
+      }
+    }
+  },
+  "deadheadEstimateOnly": "Estimate only · you decide",
+  "@deadheadEstimateOnly": {
+    "description": "Small line under the long-drive-back strip on a ride offer, when the server sent no disclaimer."
+  },
+  "deadheadPlanTitle": "Plan your way back",
+  "@deadheadPlanTitle": {
+    "description": "Title of the collapsible card on the trip that suggests busier places near the drop-off."
+  },
+  "deadheadPlanSub": "Busier places close to your drop-off:",
+  "@deadheadPlanSub": {
+    "description": "Line above the suggestions on the Plan your way back card, when the server sent no detail text."
+  },
+  "deadheadPlanFooter": "Estimate only · you decide where to go next",
+  "@deadheadPlanFooter": {
+    "description": "Footer of the Plan your way back card."
+  },
+  "deadheadThrustChip": "Thrust {multiplier}×",
+  "@deadheadThrustChip": {
+    "description": "Chip on a suggestion where Thrust (surge) is active, e.g. Thrust 1.3×.",
+    "placeholders": {
+      "multiplier": {
+        "type": "String"
+      }
+    }
+  },
+  "deadheadDistanceKm": "{km} km",
+  "@deadheadDistanceKm": {
+    "description": "Distance to a suggestion, e.g. 27 km.",
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  }
+}
